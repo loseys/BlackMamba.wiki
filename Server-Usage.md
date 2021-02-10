@@ -14,21 +14,21 @@ If you click in any client name you'll came across with the control panel, that 
   <img src="https://user-images.githubusercontent.com/61597947/107512759-08102e80-6b86-11eb-91d9-a64886706a4c.png" width=800=400alt="ST"/> 
 </p> </p>
 
-**①** Client terminal, you can type commands like a real terminal.
+**①** Client terminal, you can type commands like a real terminal;
 
-**②** Lite terminal, you can do some extra functions. It works together with the client terminal.
+**②** Lite terminal, you can do some extra functions. It works together with the client terminal;
 
-**③** Button to update the screenshot of client.
+**③** Button to update the screenshot of client;
 
-**④** After you update the screenshot it will appear in this window.
+**④** After you update the screenshot it will appear in this window;
 
-**⑤** When you press this button the mouse of client will be "locked", basically the client mouse will going infitly to left and precluding the use of mouse.
+**⑤** When you press this button the mouse of client will be "locked", basically the client mouse will going infitly to left and precluding the use of mouse;
 
-**⑥** Unlock the client mouse.
+**⑥** Unlock the client mouse;
 
-**⑦** Downloads a screenshot of client and save in a specific path of computer.
+**⑦** Downloads a screenshot of client and save in a specific path of computer;
 
-**⑧** Opens a pop-up windows and show a video streaming of screen of client.
+**⑧** Opens a pop-up window and shows a video streaming of screen of client.
 
 ## **Client Terminal**
 
