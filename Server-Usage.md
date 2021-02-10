@@ -1,6 +1,6 @@
-After you create and execute the script in the host target, the host target will send a fingerprint with some informations to the server, it will possibilite to the host connect with the server. When the host connected with the server it will calLed of client. To update the client list press the circular arrow button in the principal menu.
+# Client Control Panel
 
-> Client Control Panel
+After you create and execute the script in the host target, the host target will send a fingerprint with some informations to the server, it will possibilite to the host connect with the server. When the host connected with the server it will calLed of client. To update the client list press the circular arrow button in the principal menu.
 
 For every client connected will have a button with name of it, you can check it in the hosts button.
 
@@ -14,9 +14,9 @@ If you click in any client name you'll came across with the control panel, that 
   <img src="https://user-images.githubusercontent.com/61597947/107512759-08102e80-6b86-11eb-91d9-a64886706a4c.png" width=800=400alt="ST"/> 
 </p> </p>
 
-**①** Synchronized terminal with host, you can type commands like a real terminal.
+**①** Client terminal, you can type commands like a real terminal.
 
-**②** Lite terminal, you can do some extra functions. It works together with the terminal.
+**②** Lite terminal, you can do some extra functions. It works together with the client terminal.
 
 **③** Button to update the screenshot of client.
 
@@ -28,4 +28,10 @@ If you click in any client name you'll came across with the control panel, that 
 
 **⑦** Downloads a screenshot of client and save in a specific path of computer.
 
-**⑥** Opens a pop-up windows and show a video streaming of screen of client.
+**⑧** Opens a pop-up windows and show a video streaming of screen of client.
+
+> Client Terminal
+
+> Lite Terminal
+
+
