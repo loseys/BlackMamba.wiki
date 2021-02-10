@@ -90,7 +90,7 @@ If you click in any client name you'll came across with the control panel, that 
 
 **-webraw** ⇨ Download the text of a RAW HTTP page.
 
-     Downloading a script Python from a RAW HTTP page - Client: Windows
+     Downloading a Python script from a RAW HTTP page - Client: Windows
 
     -webraw http://dontpad.com/blackmambaframework.txt -f C:\Users\Lsy\Desktop\python_script.py
 
