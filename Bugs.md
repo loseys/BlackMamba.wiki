@@ -1,6 +1,6 @@
 This is a list of known bugs, so, if you came across with some of this bugs you don't need to open a issues. I'm current trying to fix all of theses bugs:
 
-⇨ Client reconnect with server after the user use put or get;
+⇨ Client reconnect with server after the user use fput or fget;
 
 ⇨ Webraw don't working with RAW Pastebin;
 
