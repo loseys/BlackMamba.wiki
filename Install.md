@@ -1,5 +1,3 @@
-# Install Guide
-
 > SERVER INSTALL
 
 1º - Download the BlackMamba;
