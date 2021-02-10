@@ -1,5 +1,3 @@
-## **Client Control Panel**
-
 After you create and execute the script in the host target, the host target will send a fingerprint with some informations to the server, it will possibilite to the host connect with the server. When the host connected with the server it will calLed of client. To update the client list press the circular arrow button in the principal menu.
 
 For every client connected will have a button with name of it, you can check it in the hosts button.
