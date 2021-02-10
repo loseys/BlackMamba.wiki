@@ -2,6 +2,6 @@ This is a list of known bugs, so, if you came across with some of this bugs you 
 
 ⇨ Client reconnect with server after the user use fput or fget;
 
-⇨ Webraw don't working with RAW Pastebin;
+⇨ The command -webraw don't working with RAW Pastebin;
 
 ⇨ IPV6 address number of client with blank spaces and without some characters like "b".
