@@ -32,58 +32,41 @@ If you click in any client name you'll came across with the control panel, that 
 
 ## **Client Terminal**
 
--clear
+**-clear** ⇨ Clear all content in the Client Terminal window
 
-     Clear all content in the Client Terminal
-
--fontsize <int>
-
-     Change the fontsize of Client Terminal
+**-fontsize <int>** ⇨ Change the fontsize of Client Terminal
      
-     -fontsize 13
+    -fontsize 13
 
--restart 
+**-restart** ⇨ Sends a signal to client restart the script
 
-     Sends a signal to client restart the script
+**-print** ⇨ Saves the terminal output to a text file.
 
--print
+**-history** ⇨ Shows the history of commands.
 
-    Saves the terminal output to a text file.
+**-restore** ⇨ Restores the last STDOUT.
 
--history                                     Shows the history of commands.
-
--restore                                     Restores the last STDOUT.
-
--fput <server_path> /: <client_path>
-      
-    Fput will create a crypt version of file of server path and will send the bytes to the client. For usage you'll need to set the path of file that 
-    you want to send <server_path> and set the path where the file will be saved <client_path>.
-
-    Examples:
+**-fput** ⇨ Fput will create a crypt version of file of server path and will send the bytes to the client. For usage you'll need to set the path of file that you want to send <server_path> and set the path where the file will be saved <client_path>.
      
     -fput /home/kali/desktop/script.ps1 /: C:\Users\Lsy\Desktop\script.ps1
 
     -fput /home/kali/desktop/sample.exe /: C:/Users/Lsy/Desktop/clickhere.exe
 
--fget <client_path> /: <server_path>  
-
-     Similar of the Fput, the client will create an encrypted version of the file and send bytes to the server. For usage you'll need to set the path of 
-     file that you want to donwload <client_path> and set the path where the file will be saved <server_path>
-
-     Examples:
+**-fget** ⇨ Similar of the Fput, the client will create an encrypted version of the file and send bytes to the server. For usage you'll need to set the path of file that you want to donwload <client_path> and set the path where the file will be saved <server_path>.
      
     -fput C:\Users\Lsy\Desktop\image.png /: /home/kali/image.png
 
     -fput /home/kali/desktop/sample.exe /: C:/Users/Lsy/Desktop/clickhere.exe
 
-## Lite Terminal
+# Lite Terminal
 
 -help 
                                
-     Displays this help.
+     Shows all reserved commands of Lite Terminal
 -clear    
                            
-     Clears the terminal
+     Clears all content in the Lite Terminal window
+
 -info                                Shows informations about host.
 -fontsize <int>                      Sets the font size.
 -history                             Shows the history of commands.
