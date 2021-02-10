@@ -10,4 +10,4 @@
 
 **Technical**
 
-* [Bugs](https://github.com/loseys/BlackMamba/wiki/Install)
+* [Bugs](https://github.com/loseys/BlackMamba/wiki/Bugs)
