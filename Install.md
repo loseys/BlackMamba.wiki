@@ -27,7 +27,7 @@
      IMPORTANT: Do not change the 0.0.0.0.
      
 6º (OPTIONAL) - Go to BlackMamba folder and open the "keygen.py" file. Copy the result
-key and paste in the "BlackMamba/bin/profile/crypt_key.py" ;
+key and paste in the "BlackMamba/bin/profile/crypt_key.py";
 
     The BlackMamba use a default cryptography key, is interesting that you change it.
     
