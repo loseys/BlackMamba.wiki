@@ -32,13 +32,23 @@ If you click in any client name you'll came across with the control panel, that 
 
 ## **Client Terminal**
 
--clear                                       Clears the terminal.
+-clear
 
--fontsize <int>                              Sets the font size.
+     Clear all content in the Client Terminal
 
--restart                                     Restarts the script of host.
+-fontsize <int>
 
--print                                       Saves the terminal output to a text file.
+     Change the fontsize of Client Terminal
+     
+     -fontsize 13
+
+-restart 
+
+     Sends a signal to client restart the script
+
+-print
+
+    Saves the terminal output to a text file.
 
 -history                                     Shows the history of commands.
 
@@ -66,6 +76,23 @@ If you click in any client name you'll came across with the control panel, that 
 
     -fput /home/kali/desktop/sample.exe /: C:/Users/Lsy/Desktop/clickhere.exe
 
-> Lite Terminal
+## Lite Terminal
+
+-help 
+                               
+     Displays this help.
+-clear    
+                           
+     Clears the terminal
+-info                                Shows informations about host.
+-fontsize <int>                      Sets the font size.
+-history                             Shows the history of commands.
+-softwares                           Lists the softwares installed on host.
+-keylogger start                     Start the keylogger function.
+-keylogger stop                      Stop the keylogger function.
+-keylogger print                     Shows the keylogger log.
+-webget <URL> -f <file_path>         Download a file from URL.
+-webraw <URL> -f <file_path>         Download content from raw page.
+-svideosize <width>:<height>         Sets the size of stream window.
 
 
