@@ -1,4 +1,4 @@
-# Client Control Panel
+## **Client Control Panel**
 
 After you create and execute the script in the host target, the host target will send a fingerprint with some informations to the server, it will possibilite to the host connect with the server. When the host connected with the server it will calLed of client. To update the client list press the circular arrow button in the principal menu.
 
@@ -30,7 +30,41 @@ If you click in any client name you'll came across with the control panel, that 
 
 **⑧** Opens a pop-up windows and show a video streaming of screen of client.
 
-> Client Terminal
+## **Client Terminal**
+
+-clear                                       Clears the terminal.
+
+-fontsize <int>                              Sets the font size.
+
+-restart                                     Restarts the script of host.
+
+-print                                       Saves the terminal output to a text file.
+
+-history                                     Shows the history of commands.
+
+-restore                                     Restores the last STDOUT.
+
+-fput <server_path> /: <client_path>
+      
+    Fput will create a crypt version of file of server path and will send the bytes to the client. For usage you'll need to set the path of file that 
+    you want to send <server_path> and set the path where the file will be saved <client_path>.
+
+    Examples:
+     
+    -fput /home/kali/desktop/script.ps1 /: C:\Users\Lsy\Desktop\script.ps1
+
+    -fput /home/kali/desktop/sample.exe /: C:/Users/Lsy/Desktop/clickhere.exe
+
+-fget <client_path> /: <server_path>  
+
+     Similar of the Fput, the client will create an encrypted version of the file and send bytes to the server. For usage you'll need to set the path of 
+     file that you want to donwload <client_path> and set the path where the file will be saved <server_path>
+
+     Examples:
+     
+    -fput C:\Users\Lsy\Desktop\image.png /: /home/kali/image.png
+
+    -fput /home/kali/desktop/sample.exe /: C:/Users/Lsy/Desktop/clickhere.exe
 
 > Lite Terminal
 
