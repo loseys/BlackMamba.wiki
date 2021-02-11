@@ -1,4 +1,4 @@
-The C2 terminal is a terminal that allows you send commands to multiple clients at same time.
+The C2 terminal is a terminal that allows you to send commands to multiple clients at same time.
 
 **-exec** ⇨ Executes a command by os type.
 
