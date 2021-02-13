@@ -7,7 +7,6 @@
      PyQt5
      Pillow
      PyAutoGUI
-     WMI
      pytest-shutil
      cryptography
      pynput
