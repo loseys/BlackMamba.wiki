@@ -6,7 +6,7 @@
 
 * [Install](https://github.com/loseys/BlackMamba/wiki/Install)
 
-* [Client Control Panel](https://github.com/loseys/BlackMamba/wiki/Install)
+* [Client Control Panel](https://github.com/loseys/BlackMamba/wiki/Client-Control-Panel)
 
 * [C2 Terminal](https://github.com/loseys/BlackMamba/wiki/C2-Terminal)
 
