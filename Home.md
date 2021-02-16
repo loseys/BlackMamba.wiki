@@ -13,3 +13,7 @@
 **Technical**
 
 * [Bugs](https://github.com/loseys/BlackMamba/wiki/Bugs)
+
+**FAQ**
+
+* [FAQ](https://github.com/loseys/BlackMamba/wiki/FAQ)
