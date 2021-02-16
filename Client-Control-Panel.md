@@ -42,7 +42,7 @@ If you click in any client name you'll came across with the control panel, that 
 
 **-history** ⇨ Shows the history of commands typed in the client Terminal.
 
-**-restore** ⇨ Restores the TDOUT of last command typed.
+**-restore** ⇨ Restores the STDOUT of last command typed.
 
 **-fput** ⇨ Fput will create a crypt version of file of server path and will send the bytes to the client. For usage you'll need to set the path of file that you want to send <server_path> and set the path where the file will be saved <client_path>.
      
