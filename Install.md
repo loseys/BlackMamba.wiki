@@ -4,6 +4,8 @@
     
 2º - Install the PIP packages;
 
+     pip install -r requirements.txt
+
      PyQt5
      Pillow
      PyAutoGUI
